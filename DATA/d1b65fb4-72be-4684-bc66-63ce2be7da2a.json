@@ -3,14 +3,14 @@
         "name": "Rope",
         "diameter": "9 mm",
         "construction": "TBD",
-        "installation": "23/11/2026",
+        "installation": "22/11/2026",
         "last_acquisition": {
             "amount": 20.192,
             "day": "23/11/2026",
             "hour": "15:28:11",
             "integrity": true
         },
-        "max_amount": 0.0,
+        "max_amount": 20.192,
         "lf_min_scale": 2.0,
         "lf_max_scale": 2.7,
         "low_threshold": 0.15,
